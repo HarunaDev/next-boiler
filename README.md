@@ -51,3 +51,27 @@ experimental: {
   },
 ```
 
+Install react compiler and modify next config file
+
+```bash
+npm install babel-plugin-react-compiler@latest
+```
+
+```typescript
+reactCompiler: true,
+experimental: {
+    turbopackFileSystemCacheForDev: true
+  },
+```
+
+Install tw-animate and modify your `globals.css` file
+
+```bash
+npm install --save-dev tw-animate-css
+```
+
+```css
+@import "tw-animate-css";
+```
+
+* Optional - You can install shadcn to use some [react bit components from react bits](https://reactbits.dev/)
